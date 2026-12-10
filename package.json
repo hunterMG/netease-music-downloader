@@ -44,16 +44,16 @@
   },
   "dependencies": {
     "@octokit/rest": "^19.0.7",
-    "archiver": "^5.3.1",
     "axios": "^1.6.7",
     "cheerio": "^1.0.0-rc.12",
     "cli-progress": "^3.12.0",
-    "commander": "^12.0.0",
-    "glob": "^10.3.10"
+    "commander": "^12.0.0"
   },
   "devDependencies": {
     "@types/cli-progress": "^3.11.5",
     "@types/node": "^20.10.6",
+    "archiver": "^5.3.1",
+    "glob": "^10.3.10",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.3.3"
